@@ -1,2 +1,32 @@
-# Weather-App-Project
-This project is a Python-based Weather App that uses the OpenWeather API to fetch live weather information. It allows users to search for a city and displays its current temperature, humidity, and weather conditions. It uses Python Requests to retrieve real-time data and provides simple, user-friendly output.
+Weather App with Live OpenWeather API
+
+Project Description
+
+This Python application fetches real-time weather information using the OpenWeather API.
+
+Technologies Used
+
+- Python
+- Requests
+- OpenWeather API
+- Python Dotenv
+
+Features
+
+- Search weather by city name.
+- Display current temperature.
+- Display humidity.
+- Display weather conditions.
+- Fetch live weather information.
+
+How to Run
+
+1. Install required libraries:
+   pip install requests python-dotenv
+2. Create a .env file and add your API key.
+3. Run:
+   python weather_app.py
+
+Security
+
+The API key is stored in a .env file and excluded from GitHub using .gitignore.
